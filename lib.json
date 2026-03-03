@@ -1,0 +1,11 @@
+{
+    "id": "lerpVarLibrary",
+
+    "version": "v1.0.0",
+    "engineVer": "v0.10.0",
+
+    "authors": [
+        "HmmNoPls", // the original lerpvar port for dark place rebirth
+        "RetroPizza"
+    ]
+}
